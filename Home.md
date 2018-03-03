@@ -1,5 +1,7 @@
 # Picos API
 
+![cloud-network-picosapi](https://github.com/hitch-b24/picosapi/blob/master/docs/images/network-782707_1280.png)
+
 Introducing a simple way to test and integrate with persistent compute objects (picos) with the Python scripting language. (Learn more about [Picos](http://picolabs.io/))
 
 ## What is picosapi?
