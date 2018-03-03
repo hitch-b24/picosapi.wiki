@@ -8,6 +8,12 @@ The `picosapi` Python module provides a simple, purely Python-based method of ge
 
 ## Why picosapi?
 
-Python is a high-level scripting language that is easy to read and learn. Picos are programmed using the [Kinetic Rule Language (KRL)](https://picolabs.atlassian.net/wiki/spaces/docs/pages/1189890/KRL+Manual), which is an event based language used to creating applications on the live web.
+Communication with a pico is done via HTTP requests, either as an event or as an API "function" call (I use the term 'function' here lightly). `picosapi` makes it easier to raise events in a pico and use the Sky Cloud API to interact with picos. As a high-level scripting language that is easy to read and learn, python provides an solid platform for testing, debugging, and producing HTTP interactions.
 
-UNDER DEVELOPMENT
+## Wiki Contents
+
+## Learn More
+
+## License
+
+`picosapi` is free to use under the [MIT public license](https://github.com/hitch-b24/picosapi/LICENSE)
