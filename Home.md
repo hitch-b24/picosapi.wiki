@@ -12,8 +12,13 @@ Communication with a pico is done via HTTP requests, either as an event or as an
 
 ## Wiki Contents
 
+- [Documentation]()
+- [Examples]()
+
 ## Learn More
+
+Additional information about picos can be found by visiting [Pico Labs](https://picolabs.io)
 
 ## License
 
-`picosapi` is free to use under the [MIT public license](https://github.com/hitch-b24/picosapi/LICENSE)
+`picosapi` is free to use under the [MIT public license](https://github.com/hitch-b24/picosapi/blob/master/LICENSE)
