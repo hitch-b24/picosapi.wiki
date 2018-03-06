@@ -12,6 +12,26 @@ The `picosapi` Python module provides a simple, purely Python-based method of ge
 
 Communication with a pico is done via HTTP requests, either as an event or as an API "function" call (I use the term 'function' here lightly). `picosapi` makes it easier to raise events in a pico and use the Sky Cloud API to interact with picos. As a high-level scripting language that is easy to read and learn, python provides an solid platform for testing, debugging, and producing HTTP interactions.
 
+## Installation
+
+The `picosapi` module can be installed using `pip`:
+
+```
+pip install picosapi
+```
+
+NOTE: You may have to use the `sudo` command to install the module on Linux systems
+
+```
+sudo pip install picosapi
+```
+
+You can then use the module by adding an import statement at the top of your Python file:
+
+```python
+import picosapi as picos
+```
+
 ## Wiki Contents
 
 - [HTTP Requests](https://github.com/hitch-b24/picosapi/wiki/HTTP-Requests)
