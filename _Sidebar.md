@@ -1,6 +1,6 @@
 ## Picos API Documentation
 * [Installation](https://github.com/hitch-b24/picosapi/wiki#installation)
-* [Pico URLs](https://github.com/hitch-b24/picosapi/wiki)
+* [Pico URLs](https://github.com/hitch-b24/picosapi/wiki/Pico-URLs)
 * [HTTP Requests](https://github.com/hitch-b24/picosapi/wiki/HTTP-Requests)
 * [HTTP Responses](https://github.com/hitch-b24/picosapi/wiki/HTTP-Responses)
 * [Configuration](https://github.com/hitch-b24/picosapi/wiki/Configuration)
