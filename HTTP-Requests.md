@@ -72,7 +72,8 @@ profile = {
   "contact": phone_number_string,
   "location": ...
 }
-update_sensor_url = picos.event_url(my_pico_eci, "update-sensor", "sensor", "profile_updated")
+update_sensor_url = picos.event_url(my_pico_eci, "update-sensor", 
+                                    "sensor", "profile_updated")
 ok, response = picos.put(add_sensor_url, data=profile)
 if not ok:
   print(response)
@@ -80,4 +81,4 @@ if not ok:
 ```
 
 ## DELETE
-The `picosapi.delete()` function currently is not implemented in `picosapi v0.5.1`. If called, the function will simply return `None`.
+The `picosapi.delete()` function currently is not implemented in `picosapi v0.5.2`. If called, the function will simply return `None`.
