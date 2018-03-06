@@ -22,6 +22,22 @@ There are also additional optional arguments:
 * `host` (default None) - alternately specified host IP address
 * `port` (default None) - alternately specified host port
 
+---
+**NOTE**
+
+The `picos.event_url()` function returns an `EventURL` object that has the following publicly available members:
+
+* `eci` - the event channel identifier
+* `name` - the event name or id
+* `domain` - the event domain
+* `type` - the event type
+* `host` - the target host
+* `port` - the target port
+
+In most use cases you will not need to modify the generated URL member values, but in case you do (such as programatically  changing the eci when targetting multiple picos you want to raise the same event on), they are available.
+
+---
+
 Below is an example of creating and using an Event URL when adding a new Wovyn temperature sensor pico to a sensor manager pico:
 
 ```python
@@ -44,6 +60,21 @@ There are also additional optional arguments:
 * `static` (default False) - if True, allows the generated URL object's host and port to be modified
 * `host` (default None) - alternately specified host IP address
 * `port` (default None) - alternately specified host port
+
+---
+**NOTE**
+
+The `picos.api_url()` function returns an `ApiURL` object that has the following publicly available members:
+
+* `eci` - the event channel identifier
+* `ruleset_id` - the name/id of the ruleset being targeted
+* `function` - the name of the endpoint function exposed by the ruleset
+* `host` - the target host
+* `port` - the target port
+
+In most use cases you will not need to modify the generated URL member values, but in case you do (such as programatically  changing the eci when targetting multiple picos you want to raise the same event on), they are available.
+
+---
 
 Below is an example of creating and using an API URL when querying information about Wovyn temperature sensors registered with a sensor manager pico:
 
