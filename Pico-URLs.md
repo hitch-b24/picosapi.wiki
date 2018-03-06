@@ -1,14 +1,14 @@
 Pico URLs are Python objects that hold information used to construct a URL targeting a Pico endpoint. This information can include the event channel identifier (ECI), ruleset id, event id, event domain, event type, and ruleset function name.
 
 ### Static vs. Dynamic
-The `picosapi` URL objects can be created as either static of dynamic. By default, the URL objects are created as dynamic, meaning that if the host and port values in the [`picosapi` configuration]() are changed, the URL object's host and port values will also change.
+The `picosapi` URL objects can be created as either static of dynamic. By default, the URL objects are created as dynamic, meaning that if the host and port values in the [`picosapi` configuration](https://github.com/hitch-b24/picosapi/wiki/Configuration) are changed, the URL object's host and port values will also change.
 
-Optionally, you can specify that the URL object be created as static. This means that even if somewhere else in the script you change the [`picosapi` configuration]() host and port values, statically-created URL object's host and port values will not change.
+Optionally, you can specify that the URL object be created as static. This means that even if somewhere else in the script you change the [`picosapi` configuration](https://github.com/hitch-b24/picosapi/wiki/Configuration) host and port values, statically-created URL object's host and port values will not change.
 
 ### Why dynamic URLs?
 Easy configuration. Using dynamic URLs means that even if you change the host or port that the pico engine is running on, you don't have to change the host and port values for every URL object in your script. The module takes care of that for you. 
 
-# Event URLs
+# Event URL
 Event URLs target the `/sky/event` API and can be constructed using the `picosapi.event_url()` function. This function has four required parameters:
 
 * `eci` - the event channel identifier (ECI) of the Pico to raise an event on
@@ -31,7 +31,7 @@ add_sensor_url = picos.event_url("3azLy2f772qc7bcaJlQEOA", "add-sensor", "sensor
 ok, response = picos.post(add_sensor_url, data={"sensor_id": i})
 ```
 
-# API URLs
+# API URL
 API URLs target the `/sky/cloud` API and can be constructed using the `picosapi.api_url()` function. This function has three required parameters:
 
 * `eci` - the event channel identifier (ECI) of the Pico sharing the API function
