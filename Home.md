@@ -14,8 +14,12 @@ Communication with a pico is done via HTTP requests, either as an event or as an
 
 ## Wiki Contents
 
-- [Documentation]()
-- [Examples]()
+- [HTTP Requests](https://github.com/hitch-b24/picosapi/wiki/HTTP-Requests)
+- [HTTP Responses](https://github.com/hitch-b24/picosapi/wiki/HTTP-Responses)
+- [Pico URLs](https://github.com/hitch-b24/picosapi/wiki/Pico-URLs)
+- [Configuration](https://github.com/hitch-b24/picosapi/wiki/Configuration)
+- [Error Handling](https://github.com/hitch-b24/picosapi/wiki/Internal-Error-Handling)
+- [Examples](https://github.com/hitch-b24/picosapi/wiki/Examples)
 
 ## Learn More
 
