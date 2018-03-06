@@ -1,0 +1,3 @@
+The `picosapi` module was originally developed by Braden Hitchcock while taking a distributed system design class at Brigham Young University in 2018. It is free to use and distribute under the [MIT License](https://github.com/hitch-b24/picosapi/blob/master/LICENSE).
+
+If you wish to contribute to the project, please fork the repository and create pull requests that can be merged into later versions.
