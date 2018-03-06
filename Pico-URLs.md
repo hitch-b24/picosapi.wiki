@@ -27,7 +27,8 @@ Below is an example of creating and using an Event URL when adding a new Wovyn t
 ```python
 import picosapi as picos
 ...
-add_sensor_url = picos.event_url("3azLy2f772qc7bcaJlQEOA", "add-sensor", "sensor", "new_sensor")
+add_sensor_url = picos.event_url(my_pico_eci, "add-sensor", 
+                                 "sensor", "new_sensor")
 ok, response = picos.post(add_sensor_url, data={"sensor_id": i})
 ```
 
@@ -49,6 +50,7 @@ Below is an example of creating and using an API URL when querying information a
 ```python
 import picosapi as picos
 ...
-temperature_url = picos.api_url("3azLy2f772qc7bcaJlQEOA", "manage_sensors", "temperatures")
+temperature_url = picos.api_url(my_pico_eci, "manage_sensors", 
+                                "temperatures")
 ok, response = picos.get(temperature_url)
 ```
