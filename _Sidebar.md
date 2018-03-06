@@ -8,6 +8,6 @@
 * [Examples](https://github.com/hitch-b24/picosapi/wiki/Examples)
 
 ## A Note About Picos
-Picos are useful in building Internet of Things (IoT) technology that preserves personal freedom. Developed by Pico Labs at Brigham Young University, under the direction of Dr. Phil Windley, Picos is an actor-based programming system that supports people-centric, reactive programming on the Internet of Things.
+Picos are useful in building Internet of Things (IoT) technology that preserves personal freedom. They are currently being developed under the direction of Dr. Phil Windley by Pico Labs at Brigham Young University. Picos is an actor-based programming system that supports people-centric, reactive programming on the Internet of Things.
 
 For more information about Picos, visit [Pico Labs](http://picolabs.io) or see Dr. Windley's article on [Reactive Programming with Picos](http://www.windley.com/archives/2015/11/reactive_programming_with_picos.shtml).
